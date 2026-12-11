@@ -1,0 +1,1 @@
+export const investigationFields=[['title','Exercício / cenário','text',true],['kind','Tipo','select',true,['Observação','Análise de evidências','Inconsistências','Dedução lógica','Fato ou hipótese']],['facts','Fatos observados','textarea',true],['assumptions','Hipóteses (separadas dos fatos)','textarea',false],['conclusion','Conclusão e justificativa','textarea',false]];

@@ -1,0 +1,1 @@
+export const bibleFields=[['book','Livro bíblico','text',true],['chapter','Capítulo','number',true],['verses','Versículos','text',false],['read_at','Data da leitura','date',true],['notes','Anotações e contexto','textarea',false],['lesson','Lição / aplicação pessoal','textarea',false]];

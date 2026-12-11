@@ -1,0 +1,1 @@
+export const strategyFields=[['situation','Situação / decisão','textarea',true],['options','Opções disponíveis','textarea',true],['expected','Resultados esperados','textarea',false],['risks','Riscos','textarea',false],['decision','Decisão final','textarea',false],['outcome','Resultado real','textarea',false],['lessons','Lições aprendidas','textarea',false]];

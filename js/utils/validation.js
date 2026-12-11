@@ -1,0 +1,1 @@
+export function clean(v){return String(v??'').trim()} export function required(v,label='Campo'){if(!clean(v))throw new Error(`${label} é obrigatório.`)} export function number(v,label,min=0){const n=Number(v);if(!Number.isFinite(n)||n<min)throw new Error(`${label} deve ser um número válido.`);return n}

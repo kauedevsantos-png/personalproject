@@ -1,0 +1,1 @@
+export const vocabularyFields=[['term','Palavra ou expressão em inglês','text',true],['meaning','Significado em português','text',true],['example','Frase de exemplo','textarea',false],['pronunciation','Anotação de pronúncia','text',false],['difficulty','Dificuldade','select',true,['Fácil','Média','Difícil']]];

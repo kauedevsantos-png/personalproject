@@ -1,0 +1,2 @@
+export const knowledgeCategories=['História','Geografia','Ciência','Economia','Política','Cultura','Filosofia','Sociedade','Atualidades','Programação','Matemática','Comunicação'];
+export const noteFields=[['title','Título','text',true],['category','Categoria','select',true,knowledgeCategories],['subject','Assunto','text',false],['summary','Resumo com suas palavras','textarea',true],['concepts','Conceitos importantes','textarea',false],['examples','Exemplos','textarea',false],['sources','Fontes','textarea',false],['observations','Observações pessoais','textarea',false]];
