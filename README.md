@@ -105,3 +105,7 @@ PERSONAL-PROJECT/
 ├── database/ (schema, policies, seed)
 └── README.md
 ```
+
+
+## E.V. em nuvem
+Consulte `EV-CLOUD-SETUP.md` para configurar a assistente na Cloudflare Workers AI e Supabase.

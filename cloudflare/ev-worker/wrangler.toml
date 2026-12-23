@@ -1,0 +1,12 @@
+name = "personal-project-ev"
+main = "src/index.js"
+compatibility_date = "2026-12-23"
+
+[ai]
+binding = "AI"
+
+[vars]
+APP_ORIGIN = "https://SEU-PROJETO.vercel.app"
+SUPABASE_URL = "https://ydgsamlmrjzsbxerxrho.supabase.co"
+# A chave publishable/anon pode ficar como variável; nunca use service_role.
+SUPABASE_ANON_KEY = "COLE_SUA_CHAVE_PUBLICA_AQUI"
